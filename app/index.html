@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearthside — the Bennett household budget</title>
+<meta name="description" content="Hearthside is a complete household budget: dashboard, transactions, budgets, bills, savings goals and reports for one family's money, all in the browser.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app">
+  <aside id="sidebar"></aside>
+  <main id="main">
+    <header id="topbar">
+      <div>
+        <h1 id="view-title">Dashboard</h1>
+        <p class="topbar-sub">Every figure updates the moment you change anything.</p>
+      </div>
+      <div class="topbar-actions">
+        <div class="month-switcher" role="group" aria-label="Choose month">
+          <button id="month-prev" type="button" aria-label="Previous month">‹</button>
+          <span id="month-name">November 2026</span>
+          <button id="month-next" type="button" aria-label="Next month">›</button>
+        </div>
+        <button class="btn primary" id="add-txn" type="button">+ Add transaction</button>
+      </div>
+    </header>
+    <section id="view"></section>
+    <footer id="foot">
+      <p>Hearthside keeps its ledger in this browser only — nothing leaves the household. Seeded with June–November 2026 so every page opens full.</p>
+    </footer>
+  </main>
+</div>
+<nav id="bottomnav" aria-label="Sections"></nav>
+<div id="modal-root"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
